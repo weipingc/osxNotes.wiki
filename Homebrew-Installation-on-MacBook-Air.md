@@ -1,3 +1,4 @@
+```console
 MacBook-Air:bin wei$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ==> This script will install:
 /usr/local/bin/brew
@@ -200,3 +201,4 @@ Read the analytics documentation (and how to opt-out) here:
 - Further documentation: 
     https://docs.brew.sh
 MacBook-Air:bin wei$ 
+```
