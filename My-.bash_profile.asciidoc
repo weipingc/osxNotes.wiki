@@ -1,0 +1,46 @@
+----
+# Enter proxy_on  to set    the environment variables.
+# Enter proxy_off to remove the environment variables.
+source ~/pxyrc   # add this so proxy_ commands are always available
+
+export PS1="\w => "
+export PS2="=> "
+
+alias a="alias" # comment example, display all aliases
+a bashso="source ~/.bash_profile"
+a bashvi="vi ~/.bash_profile"
+a caf="caffeinate -t"
+a clr="clear"
+a fn="find . -name"
+a h="history"
+a hoff="set +o history"
+a hon="set -o history"
+a kreset="kdestroy; kinit"
+a la="ls -a"
+a ll="ls -lt"
+a lla="ls -lta"
+a sl="ls"
+
+# Define a function so we can find strings within files like:
+#     findgrep <file-name-pattern> <string-pattern>
+#       (grep executes once against the output from find concatenated)
+#     findgrepm <file-name-pattern> <string-pattern>
+#       (grep executed as many times as FIND finds occurences, use it when output of find command is TOO big)
+# Example:
+#    findgrep '*.xml' 'jetty'
+function findgrep()  { find . -name "$1" -exec grep "$2" {} \+ > /tmp/findgrep.txt 2> /dev/null ; }
+function findgrepm() { find . -name "$1" -exec grep "$2" {} \; > /tmp/findgrep.txt 2> /dev/null ; }
+
+# OS X
+a showAllFilesOn="defaults write com.apple.finder AppleShowAllFiles TRUE; killall Finder"
+a showAllFilesOff="defaults write com.apple.finder AppleShowAllFiles FALSE; killall Finder"
+
+# Docker
+a docdn="docker-compose down"
+a docps="docker ps"
+a docup="docker-compose up -d"
+a doclogin="docker login registry.sfgitlab.opr.statefarm.org"
+a docpostdemo="docker exec -it gs-spring-boot-postgres-jdbc_postgres_1 psql -U postgres postgres_demo"
+
+
+----
