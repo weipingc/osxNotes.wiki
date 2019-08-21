@@ -1,0 +1,7 @@
+### List open ports
+----
+~ => lsof -i :8180
+COMMAND  PID USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+java    4567 myq4  357u  IPv6 0x6b4cf59b84512be9      0t0  TCP *:8180 (LISTEN)
+~ => lsof -i tcp
+----
