@@ -30,6 +30,8 @@ a sl="ls"
 #    findgrep '*.xml' 'jetty'
 function findgrep()  { find . -name "$1" -exec grep "$2" {} \+ > /tmp/findgrep.txt 2> /dev/null ; }
 function findgrepm() { find . -name "$1" -exec grep "$2" {} \; > /tmp/findgrep.txt 2> /dev/null ; }
+function findrm()  { find . -name "$1" -exec rm -R {} \+ > /tmp/findrm.txt 2> /dev/null ; }
+function findrmm() { find . -name "$1" -exec rm -R {} \; > /tmp/findrm.txt 2> /dev/null ; }
 
 # OS X
 a showAllFilesOn="defaults write com.apple.finder AppleShowAllFiles TRUE; killall Finder"
