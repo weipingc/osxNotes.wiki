@@ -44,5 +44,25 @@ a docup="docker-compose up -d"
 a doclogin="docker login registry.sfgitlab.opr.statefarm.org"
 a docpostdemo="docker exec -it gs-spring-boot-postgres-jdbc_postgres_1 psql -U postgres postgres_demo"
 
+# Python
+a py3="python3"
+a jupynb="jupyter-notebook"
+
+# Git
+a gad="git add"
+a gbr="git branch -a | more"
+a gch="git checkout"
+a gls="git ls-tree -t HEAD"
+a gdf="echo ---------------------------------------------------------------------------------------------------------; git diff"
+a gdfn="echo ---------------------------------------------------------------------------------------------------------; git diff --name-only"
+a gcom="git commit -m"
+a gpul="git pull"
+a gpus="git push"
+a gst="git status"
+
+# Maven
+a mvnful="mvn $MAVEN_CLI_OPTS clean install verify -PPIT sonar:sonar"
+a mvnds="mvn dependency:sources"
+a mvnjd="mvn dependency:resolve -Dclassifier=javadoc"
 
 ----
